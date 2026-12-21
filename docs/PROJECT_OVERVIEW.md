@@ -11,6 +11,7 @@ before sending AI-generated replies.
 
 ## Core principles
 
+- MIT-licensed open-source project
 - Local-first execution
 - No mandatory paid AI services
 - Human approval by default

@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "description": "A local-first WhatsApp AI assistant.",
   "private": true,
+  "license": "MIT",
   "packageManager": "npm@11.16.0",
   "engines": {
     "node": ">=24.15.0 <25",
